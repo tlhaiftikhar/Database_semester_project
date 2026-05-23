@@ -1,0 +1,236 @@
+/* ============================================================
+   style.css — Ivor Paine Memorial Hospital System
+   ============================================================ */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f0f4f8;
+    color: #333;
+    min-height: 100vh;
+}
+
+/* ---- HEADER ---- */
+header {
+    background: linear-gradient(135deg, #1a3c6e 0%, #2563a8 100%);
+    color: #fff;
+    padding: 18px 32px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.25);
+}
+header .logo {
+    font-size: 2rem;
+}
+header h1 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: .5px;
+}
+header p {
+    font-size: .82rem;
+    opacity: .85;
+}
+
+/* ---- NAV ---- */
+nav {
+    background: #1a3c6e;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    padding: 0 12px;
+}
+nav a {
+    color: #cfe0f5;
+    text-decoration: none;
+    padding: 11px 18px;
+    font-size: .88rem;
+    border-bottom: 3px solid transparent;
+    transition: all .2s;
+}
+nav a:hover, nav a.active {
+    color: #fff;
+    border-bottom-color: #5ab3f7;
+    background: rgba(255,255,255,.07);
+}
+
+/* ---- MAIN LAYOUT ---- */
+.container {
+    max-width: 1200px;
+    margin: 28px auto;
+    padding: 0 20px;
+}
+
+/* ---- PAGE TITLE ---- */
+.page-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #1a3c6e;
+    margin-bottom: 20px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #2563a8;
+}
+
+/* ---- CARDS ---- */
+.card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 6px rgba(0,0,0,.1);
+    padding: 24px;
+    margin-bottom: 24px;
+}
+.card h2 {
+    font-size: 1.05rem;
+    color: #1a3c6e;
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+
+/* ---- FORM ELEMENTS ---- */
+.form-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 14px;
+}
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 200px;
+}
+.form-group label {
+    font-size: .82rem;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: .4px;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 9px 12px;
+    border: 1px solid #ccd7e6;
+    border-radius: 5px;
+    font-size: .93rem;
+    color: #333;
+    background: #f7fafd;
+    transition: border .2s;
+    outline: none;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #2563a8;
+    background: #fff;
+}
+.form-group textarea {
+    resize: vertical;
+    min-height: 70px;
+}
+
+/* ---- BUTTONS ---- */
+.btn {
+    padding: 9px 22px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: .92rem;
+    font-weight: 600;
+    transition: background .2s, transform .1s;
+}
+.btn:active { transform: scale(.97); }
+.btn-primary   { background: #2563a8; color: #fff; }
+.btn-primary:hover { background: #1a4d8f; }
+.btn-success   { background: #1e7e4a; color: #fff; }
+.btn-success:hover { background: #166039; }
+.btn-danger    { background: #c0392b; color: #fff; }
+.btn-danger:hover  { background: #a0291e; }
+.btn-secondary { background: #6c757d; color: #fff; }
+.btn-secondary:hover { background: #565e64; }
+.btn-sm { padding: 5px 12px; font-size: .82rem; }
+
+/* ---- TABLES ---- */
+.table-wrap {
+    overflow-x: auto;
+    border-radius: 6px;
+    border: 1px solid #dde8f5;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .88rem;
+}
+thead th {
+    background: #1a3c6e;
+    color: #fff;
+    padding: 11px 14px;
+    text-align: left;
+    font-weight: 600;
+    white-space: nowrap;
+}
+tbody tr { border-bottom: 1px solid #e8eef6; }
+tbody tr:last-child { border-bottom: none; }
+tbody tr:hover { background: #f0f7ff; }
+tbody td { padding: 9px 14px; vertical-align: top; }
+
+/* ---- ALERTS ---- */
+.alert {
+    padding: 11px 16px;
+    border-radius: 5px;
+    margin-bottom: 14px;
+    font-size: .9rem;
+    font-weight: 500;
+}
+.alert-success { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+.alert-error   { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+.alert-info    { background: #d1ecf1; color: #0c5460; border: 1px solid #bee5eb; }
+
+/* ---- DASHBOARD TILES ---- */
+.tiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 18px;
+    margin-bottom: 28px;
+}
+.tile {
+    background: #fff;
+    border-radius: 8px;
+    padding: 22px 20px;
+    text-align: center;
+    box-shadow: 0 1px 6px rgba(0,0,0,.1);
+    text-decoration: none;
+    color: #333;
+    border-top: 4px solid #2563a8;
+    transition: transform .2s, box-shadow .2s;
+}
+.tile:hover { transform: translateY(-3px); box-shadow: 0 4px 14px rgba(0,0,0,.15); }
+.tile .icon { font-size: 2.2rem; margin-bottom: 8px; }
+.tile .label { font-size: .85rem; font-weight: 600; color: #1a3c6e; }
+.tile .count { font-size: 1.7rem; font-weight: 700; color: #2563a8; margin: 4px 0; }
+
+/* ---- MISC ---- */
+.no-data { text-align: center; color: #888; padding: 26px; font-style: italic; }
+.badge {
+    display: inline-block;
+    padding: 2px 9px;
+    border-radius: 12px;
+    font-size: .77rem;
+    font-weight: 700;
+}
+.badge-blue   { background: #cce0ff; color: #1a3c6e; }
+.badge-green  { background: #d4f5e2; color: #1a6b35; }
+.badge-orange { background: #ffe8cc; color: #7a4500; }
+.badge-red    { background: #ffd9d9; color: #7a0000; }
+
+footer {
+    text-align: center;
+    padding: 18px;
+    font-size: .8rem;
+    color: #999;
+    border-top: 1px solid #dde;
+    margin-top: 32px;
+}
